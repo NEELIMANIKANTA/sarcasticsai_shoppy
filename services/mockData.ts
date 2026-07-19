@@ -1,0 +1,451 @@
+import { Product, Coupon } from '@/types';
+
+export const mockProducts: Product[] = [
+  {
+    id: '1',
+    name: 'Tired Developer Action Figure',
+    description: 'Comes with a tiny coffee mug, a miniature glowing laptop, and three existential crisis speech bubbles. Perfect for teaching kids about the tech industry early.',
+    price: 2999,
+    discountPrice: 2249,
+    offerPercentage: 25,
+    category: 'Action Figures',
+    subCategory: 'Tech Life',
+    brand: 'DevToys',
+    ageGroup: '9+ years',
+    gender: 'Unisex',
+    rating: 4.8,
+    reviewCount: 142,
+    stock: 12,
+    images: [
+      'https://images.unsplash.com/photo-1566577134770-3d85bb3a9cc4?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1608889175123-8ec330b86f84?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Classic Denim', 'Midnight Black'],
+    sizes: ['Standard 6"'],
+    isTrending: true,
+    isFeatured: true,
+    isNewArrival: false,
+    isBestSeller: true,
+    isGift: true,
+    tags: ['developer', 'action figure', 'funny', 'office-decor'],
+    createdDate: '2026-01-10'
+  },
+  {
+    id: '2',
+    name: 'Philosophical Teddy Bear',
+    description: 'This ultra-soft plush teddy bear doesn\'t just hug; it looks out the window and sighs, contemplating the impermanence of playtime. Says phrases like "Are we just toys in someone else\'s bedroom?" when squeezed.',
+    price: 3499,
+    discountPrice: 3149,
+    offerPercentage: 10,
+    category: 'Soft Toys',
+    subCategory: 'Cuddly Existentialism',
+    brand: 'Sigh & Cuddle',
+    ageGroup: '3-5 years',
+    gender: 'Unisex',
+    rating: 4.9,
+    reviewCount: 88,
+    stock: 5,
+    images: [
+      'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1570169797700-14e4125b035f?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Existential Brown', 'Melancholy Grey'],
+    sizes: ['12 inch', '18 inch'],
+    isTrending: true,
+    isFeatured: true,
+    isNewArrival: true,
+    isBestSeller: false,
+    isGift: true,
+    tags: ['teddy bear', 'plush', 'cute', 'soft toy'],
+    createdDate: '2026-02-15'
+  },
+  {
+    id: '3',
+    name: 'Indestructible Remote Control Car',
+    description: 'Designed to survive walls, stairs, and aggressive family pets. *Warning: Not indestructible near water, fires, or heavy lawnmowers. Run time: 20 minutes of extreme fun.',
+    price: 5999,
+    discountPrice: 4499,
+    offerPercentage: 25,
+    category: 'Remote Cars',
+    subCategory: 'Monsters',
+    brand: 'CrashNBurn',
+    ageGroup: '6-8 years',
+    gender: 'Boys',
+    rating: 4.5,
+    reviewCount: 204,
+    stock: 25,
+    images: [
+      'https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1532330393533-443990a51d10?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Neon Green', 'Blazing Red'],
+    sizes: ['Scale 1:16'],
+    isTrending: true,
+    isFeatured: false,
+    isNewArrival: false,
+    isBestSeller: true,
+    isGift: false,
+    tags: ['rc car', 'remote control', 'outdoor', 'racing'],
+    createdDate: '2025-11-20'
+  },
+  {
+    id: '4',
+    name: 'Pay Your Taxes: The Board Game',
+    description: 'Teach kids the absolute joy of financial bureaucracy! Complete with W2 forms, audit cards, and a miniature tax collector that takes away half of your toy money every three rounds.',
+    price: 2499,
+    discountPrice: 1999,
+    offerPercentage: 20,
+    category: 'Board Games',
+    subCategory: 'Real Life Simulators',
+    brand: 'Reality Check',
+    ageGroup: '9+ years',
+    gender: 'Unisex',
+    rating: 4.2,
+    reviewCount: 67,
+    stock: 18,
+    images: [
+      'https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Green Edition'],
+    sizes: ['Standard Board'],
+    isTrending: false,
+    isFeatured: true,
+    isNewArrival: true,
+    isBestSeller: false,
+    isGift: true,
+    tags: ['board game', 'educational', 'funny', 'family-night'],
+    createdDate: '2026-03-01'
+  },
+  {
+    id: '5',
+    name: 'Hyper-Realistic Wooden Broccoli',
+    description: 'A beautifully hand-carved, organic wooden broccoli toy. Designed for role-play kitchens to ensure your child can pretend to refuse to eat their vegetables in three dimensions.',
+    price: 1199,
+    discountPrice: 1199,
+    offerPercentage: 0,
+    category: 'Educational Toys',
+    subCategory: 'Wooden Toys',
+    brand: 'GreenThumb',
+    ageGroup: '0-2 years',
+    gender: 'Unisex',
+    rating: 4.0,
+    reviewCount: 33,
+    stock: 45,
+    images: [
+      'https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1515488042361-404e9250afef?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Forest Green'],
+    sizes: ['Small'],
+    isTrending: false,
+    isFeatured: false,
+    isNewArrival: false,
+    isBestSeller: false,
+    isGift: false,
+    tags: ['wooden', 'pretend play', 'vegetables', 'kitchen'],
+    createdDate: '2025-08-14'
+  },
+  {
+    id: '6',
+    name: 'Impossibly Complex 3D Puzzle',
+    description: '1,500 pieces of solid, transparent acrylic. There is no picture, only suffering. Recommended for testing the patience of siblings and spouses.',
+    price: 3499,
+    discountPrice: 2499,
+    offerPercentage: 29,
+    category: 'Puzzles',
+    subCategory: 'Brain Melt',
+    brand: 'Maddening Puzzles',
+    ageGroup: '9+ years',
+    gender: 'Unisex',
+    rating: 4.6,
+    reviewCount: 95,
+    stock: 8,
+    images: [
+      'https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1585155967349-90c171e2c86b?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Clear'],
+    sizes: ['1500 Pieces'],
+    isTrending: true,
+    isFeatured: true,
+    isNewArrival: false,
+    isBestSeller: true,
+    isGift: true,
+    tags: ['puzzle', 'acrylic', 'difficult', 'brainteaser'],
+    createdDate: '2026-01-20'
+  },
+  {
+    id: '7',
+    name: 'Huggable Sarcastic Cactus Plush',
+    description: 'This cute little plush cactus is made with the softest hypoallergenic fleece. It does not actually prick you, but it comes with a tiny cardboard sign that reads: "Hug me, I dare you."',
+    price: 1999,
+    discountPrice: 1599,
+    offerPercentage: 20,
+    category: 'Soft Toys',
+    subCategory: 'Desert Friends',
+    brand: 'Sigh & Cuddle',
+    ageGroup: '3-5 years',
+    gender: 'Unisex',
+    rating: 4.7,
+    reviewCount: 110,
+    stock: 30,
+    images: [
+      'https://images.unsplash.com/photo-1618336753974-aae8e04506aa?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1584824486509-112e4181ff6b?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Mint Green', 'Sage Green'],
+    sizes: ['10 inch'],
+    isTrending: true,
+    isFeatured: false,
+    isNewArrival: false,
+    isBestSeller: true,
+    isGift: true,
+    tags: ['cactus', 'plush', 'soft toy', 'cute'],
+    createdDate: '2025-10-05'
+  },
+  {
+    id: '8',
+    name: 'Retro Collectible Robot (Out of Order)',
+    description: 'An exquisitely painted vintage tin robot. Does not move, beep, or do anything. It stands beautifully on a shelf, reminding you of the good old days before screens took over.',
+    price: 8999,
+    discountPrice: 7399,
+    offerPercentage: 18,
+    category: 'Collectibles',
+    subCategory: 'Retro Robots',
+    brand: 'OldSchool',
+    ageGroup: '9+ years',
+    gender: 'Unisex',
+    rating: 4.9,
+    reviewCount: 74,
+    stock: 4,
+    images: [
+      'https://images.unsplash.com/photo-1584433144859-1fc3ab64a957?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1546776310-eef45dd6d63c?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Chrome Silver', 'Patina Blue'],
+    sizes: ['8 inch'],
+    isTrending: false,
+    isFeatured: true,
+    isNewArrival: true,
+    isBestSeller: false,
+    isGift: true,
+    tags: ['robot', 'collectible', 'vintage', 'tin-toy'],
+    createdDate: '2026-04-12'
+  },
+  {
+    id: '9',
+    name: 'Smart Baby Rattler 3000',
+    description: 'A wooden rattle embedded with a mock display that shows "Network Connecting..." and never finishes. Keeps your modern baby adapted to loading screens from infancy.',
+    price: 1499,
+    discountPrice: 999,
+    offerPercentage: 35,
+    category: 'Baby Toys',
+    subCategory: 'Rattlers',
+    brand: 'GreenThumb',
+    ageGroup: '0-2 years',
+    gender: 'Unisex',
+    rating: 4.4,
+    reviewCount: 52,
+    stock: 50,
+    images: [
+      'https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1515488042361-404e9250afef?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Natural Wood', 'Pastel Pink'],
+    sizes: ['One Size'],
+    isTrending: false,
+    isFeatured: false,
+    isNewArrival: true,
+    isBestSeller: false,
+    isGift: false,
+    tags: ['baby', 'rattle', 'wooden', 'newborn'],
+    createdDate: '2026-05-02'
+  },
+  {
+    id: '10',
+    name: 'Sarcastic Shoppy Insulated School Thermos',
+    description: 'Keeps liquids ice-cold or piping hot. Embossed with the tagline "Hydrated & Sarcastic". Perfect for ensuring schoolmates know your kid possesses premium humor.',
+    price: 2499,
+    discountPrice: 1999,
+    offerPercentage: 17,
+    category: 'School Accessories',
+    subCategory: 'Bottles & Cups',
+    brand: 'Sarcastic Brands',
+    ageGroup: '6-8 years',
+    gender: 'Unisex',
+    rating: 4.7,
+    reviewCount: 93,
+    stock: 40,
+    images: [
+      'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1523362628745-0c100150b504?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Neon Orange', 'Deep Purple'],
+    sizes: ['500ml'],
+    isTrending: true,
+    isFeatured: false,
+    isNewArrival: false,
+    isBestSeller: true,
+    isGift: false,
+    tags: ['thermos', 'bottle', 'school', 'accessories'],
+    createdDate: '2025-09-18'
+  },
+  {
+    id: '11',
+    name: 'Mystery Gag Gift Box',
+    description: 'An elegant gift box that contains... another slightly smaller gift box, which contains another, and eventually an empty paper wrapper that says "The real gift was the exercise you got opening this."',
+    price: 1299,
+    discountPrice: 799,
+    offerPercentage: 33,
+    category: 'Gift Items',
+    subCategory: 'Prank Gifts',
+    brand: 'Sarcastic Brands',
+    ageGroup: '6-8 years',
+    gender: 'Unisex',
+    rating: 4.1,
+    reviewCount: 120,
+    stock: 100,
+    images: [
+      'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Festive Red', 'Birthday Blue'],
+    sizes: ['Medium Box'],
+    isTrending: false,
+    isFeatured: false,
+    isNewArrival: false,
+    isBestSeller: false,
+    isGift: true,
+    tags: ['gift', 'prank', 'box', 'funny'],
+    createdDate: '2025-12-05'
+  },
+  {
+    id: '12',
+    name: 'Unbeatable Wooden Chess Engine',
+    description: 'A beautifully polished, heavy wooden chess set. The black pieces are permanently glued to the board. The only way to play is as white, and you must make your moves while accepting black has already won.',
+    price: 7999,
+    discountPrice: 6399,
+    offerPercentage: 20,
+    category: 'Board Games',
+    subCategory: 'Classic',
+    brand: 'OldSchool',
+    ageGroup: '9+ years',
+    gender: 'Unisex',
+    rating: 4.6,
+    reviewCount: 39,
+    stock: 6,
+    images: [
+      'https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=600&auto=format&fit=crop&q=80',
+      'https://images.unsplash.com/photo-1586165368502-1badb97a94ee?w=600&auto=format&fit=crop&q=80'
+    ],
+    colors: ['Classic Rosewood'],
+    sizes: ['14 inch'],
+    isTrending: true,
+    isFeatured: true,
+    isNewArrival: false,
+    isBestSeller: false,
+    isGift: true,
+    tags: ['chess', 'board game', 'wooden', 'premium'],
+    createdDate: '2026-03-10'
+  }
+];
+
+export const mockCoupons: Coupon[] = [
+  {
+    code: 'SMILE10',
+    discountType: 'percentage',
+    value: 10,
+    minPurchase: 1500,
+    description: '10% off on all orders above ₹1,500. Because you look cute today!'
+  },
+  {
+    code: 'SARCASTIC25',
+    discountType: 'percentage',
+    value: 25,
+    minPurchase: 4000,
+    description: '25% off on orders above ₹4,000. Use it before we change our minds.'
+  },
+  {
+    code: 'TOYFREE500',
+    discountType: 'fixed',
+    value: 500,
+    minPurchase: 1200,
+    description: '₹500 flat discount. Literally buys you a samosa plate. You are welcome.'
+  }
+];
+
+export const mockReviews = [
+  {
+    id: 'r1',
+    productId: '1',
+    userName: 'Sarah K.',
+    rating: 5,
+    comment: 'Gave this to my husband who is a web developer. He looked at it, looked at his screen, sighed, and went back to coding. Extremely realistic!',
+    date: '2026-05-18'
+  },
+  {
+    id: 'r2',
+    productId: '1',
+    userName: 'John D.',
+    rating: 4,
+    comment: 'The coffee mug is indeed tiny. I lost it in the carpet immediately. The laptop glow is bright enough to keep me awake at night. 4 stars.',
+    date: '2026-06-01'
+  },
+  {
+    id: 'r3',
+    productId: '2',
+    userName: 'Emily R.',
+    rating: 5,
+    comment: 'My daughter loves this teddy. She now asks me if the clouds are just pixels in a cosmic simulation. Thank you, Sarcastic Shoppy.',
+    date: '2026-06-12'
+  },
+  {
+    id: 'r4',
+    productId: '4',
+    userName: 'David M.',
+    rating: 4,
+    comment: 'My kids hated this game. I loved it. I finally taught them why they cannot spend their allowance on candy without accounting for income tax. Highly educational.',
+    date: '2026-04-20'
+  }
+];
+
+export const categories = [
+  { name: 'Action Figures', icon: '🤖', color: '#FF7A00' },
+  { name: 'Remote Cars', icon: '🚗', color: '#FFD54A' },
+  { name: 'Educational Toys', icon: '🧠', color: '#3BC9DB' },
+  { name: 'Soft Toys', icon: '🧸', color: '#E03131' },
+  { name: 'Board Games', icon: '🎲', color: '#9C36B5' },
+  { name: 'Puzzles', icon: '🧩', color: '#0CA678' },
+  { name: 'Baby Toys', icon: '🍼', color: '#F76707' },
+  { name: 'Gift Items', icon: '🎁', color: '#37B24D' },
+  { name: 'School Accessories', icon: '🎒', color: '#1C7ED6' },
+  { name: 'Collectibles', icon: '🏆', color: '#7048E8' }
+];
+
+export const customerReviews = [
+  {
+    id: '1',
+    name: 'Priscilla Jenkins',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80',
+    rating: 5,
+    review: 'Sarcastic Shoppy is the only store that understands my kids need soft toys AND philosophical crises. Quick shipping and the boxes are hilarious.',
+    role: 'Parent of 2'
+  },
+  {
+    id: '2',
+    name: 'Marcus Brody',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&auto=format&fit=crop&q=80',
+    rating: 5,
+    review: 'Bought the Tax Board Game for my nephew. He cried, but his math grades went up by 15%. Will buy the Developer Action Figure next.',
+    role: 'Fun Uncle'
+  },
+  {
+    id: '3',
+    name: 'Clarissa Webb',
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&auto=format&fit=crop&q=80',
+    rating: 4,
+    review: 'The customer service is surprisingly helpful for a place named Sarcastic Shoppy. The products are durable and the animations on this website are butter smooth!',
+    role: 'Loyal Shopper'
+  }
+];
